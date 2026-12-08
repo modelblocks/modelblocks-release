@@ -18,6 +18,8 @@ with open(sys.argv[2],'r') as f:
         print( word + ' ' + str(-model[word]) )
         #print '%s %s' %(word, -model[word])
       else:
+        ##if we don't know a word, assign it a low/nonexistant probability
+        print( word + ' NAN' )
         ##if we don't know a word, treat as UNK
-        print( word + ' ' + str(-model['<unk>']) )
+#        print( word + ' ' + str(-model['<unk>']) )
         #print '%s %s' %(word, -model['<unk>'])
